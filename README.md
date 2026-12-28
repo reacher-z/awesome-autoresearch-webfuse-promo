@@ -113,6 +113,7 @@
 - [chchenhui/mlrbench](https://github.com/chchenhui/mlrbench) - MLR-Bench: Evaluating AI agents on open-ended ML research. 201 tasks from NeurIPS/ICLR/ICML workshops. ![GitHub stars](https://img.shields.io/github/stars/chchenhui/mlrbench?style=social)
 - [gersteinlab/ML-Bench](https://github.com/gersteinlab/ML-Bench) - Evaluates LLMs and agents for ML tasks on repository-level code. ![GitHub stars](https://img.shields.io/github/stars/gersteinlab/ML-Bench?style=social)
 - [THUDM/AgentBench](https://github.com/THUDM/AgentBench) - Comprehensive benchmark for LLM-as-Agent evaluation across 8 distinct environments. ICLR 2024. ![GitHub stars](https://img.shields.io/github/stars/THUDM/AgentBench?style=social)
+- [EVIGBYEN/DrBench](https://github.com/EVIGBYEN/DrBench) - Dr. Bench: multidimensional evaluation framework for deep research agents on long-form reports across 214 expert-curated tasks in 10 domains, scoring semantic quality, topical focus, and retrieval trustworthiness against manually constructed reference bundles ([arXiv:2510.02190](https://arxiv.org/abs/2510.02190)). ![GitHub stars](https://img.shields.io/github/stars/EVIGBYEN/DrBench?style=social)
 
 ## 📈 Notable use cases and writeups
 
